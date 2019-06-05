@@ -1,1 +1,0 @@
-## This wiki is designed for the 1.0.1 version of voidchest.
