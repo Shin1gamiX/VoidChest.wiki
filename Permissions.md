@@ -14,6 +14,7 @@
 |`voidchest.stats.other`| Gives access to the **/voidchest stats <player>** command.|
 |`voidchest.toggle/ignore`| Gives access to the **/voidchest toggle** command.|
 |`voidchest.locate`| Gives access to the **/voidchest locate** command.|
+|`voidchest.creative.bypass`| Allows the user to interact with voidchests while in creative mode.|
 |`voidchest.break.<voidchest>`|Allows the user to **break** a specific voidchest type.|
 |`voidchest.break.*`|Allows the user to **break** all voidchest types.|
 |`voidchest.place.<voidchest>`|Allows the user to **place** a specific voidchest type.|
