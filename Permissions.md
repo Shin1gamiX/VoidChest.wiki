@@ -1,5 +1,3 @@
-(Still under construction)...
-
 |Permission|Description|
 |-------------|-------------|
 |`voidchest.developer`|Gives access to developer features.|
