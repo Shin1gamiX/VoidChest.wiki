@@ -11,8 +11,7 @@ Messages:
   - ' &8» &7/voidchest &elist &7- &oList all available voidchest names.'
   - ' &8» &7/voidchest &emode &7- &oDisplays the current voidchest mode being used.'
   - ' &8» &7/voidchest &echunk &7- &oShows the chunk''s border with an effect.'
-  - ' &8» &7/voidchest &egive <voidchest> &o[player] [amount] &7- &oGive someone some
-    voidchests.'
+  - ' &8» &7/voidchest &egive <voidchest> &o[player] [amount] &7- &oGive someone some voidchests.'
   - ' &8» &7/voidchest &eboost &o<player> <boost_amount> <time_in_seconds> &7- &oBoost a player''s income!'
   - ' &8» &7/voidchest &elocate &o<player> [page] &7- &oLocate a player''s voidchests.'
   - ''
@@ -35,6 +34,7 @@ VoidChest:
   Give-Invalid: '&c&l(!) &cNo voidchest by the name &e%voidchest% &cexists.'
   Receive: '&a&l(!) &aYou have received &7%amount%x %voidchest% &3voidchest(s)&a.'
   List: '&7&l(!) &7Currently &e%amount% &7voidchests loaded: &e%voidchests%'
+  Money-Logging: 'The player %player% has made %amount%$ from a voidchest located in %location_world%, %location_x%, %location_y%, %location_z%'
   Mode:
   - '&7&l(!) &7Current voidchest mode being used is: &e%voidchest_mode%'
   - '&7&l(!) &7Current economy plugin being used is: &e%economy_mode%'
@@ -79,4 +79,5 @@ Stats:
   - '&7Items purged: &6%items_purged%'
   - ''
   - '&7&l&m------==[&6 %player% Stats &7&l&m]==------'
+
 ~~~
