@@ -1,36 +1,16 @@
-This is to be modified later and made simpler.
-~~~
-permissions:
-  voidchest.boost:
-    description: Gives access to the boost command.
-  voidchest.give:
-    description: Gives access to the give command.
-  voidchest.help:
-    description: Gives access to the help command, menu.
-  voidchest.list:
-    description: Gives access to the list command.
-  voidchest.mode:
-    description: Gives access to the mode command.
-  voidchest.purge:
-    description: Gives access to the purge command.
-  voidchest.reload:
-    description: Gives access to the reload command.
-  voidchest.stats:
-    description: Gives access to the stats command.
-  voidchest.stats.other:
-    description: Gives access to the stats command for other users.
-  voidchest.toggle:
-    description: Gives access to the toggle messages command.
-  voidchest.break.*:
-    description: Gives access to break all voidchest types.
-  voidchest.place.*:
-    description: Gives access to place all voidchest types.
-  voidchest.break.*:
-    description: Gives access to break all voidchest types.
-  voidchest.break.bypass:
-    description: Gives access to break other user's voidchests.
-  voidchest.creative.bypass:
-    description: Gives access to interact with voidchests while in creative mode regardless.
-  voidchest.limit.bypass:
-    description: Allows the player to bypass the voidchest amount limit.
-~~~
+Colons can be used to align columns.
+
+| Permission | Description |
+| ------------- |-------------|
+| `voidchest.boost`      | Gives access to the **/voidchest boost** command.|
+| `voidchest.boost`      | Gives access to the **/voidchest boost** command.|
+| `voidchest.boost`      | Gives access to the **/voidchest boost** command.|
+
+There must be at least 3 dashes separating each header cell.
+The outer pipes (|) are optional, and you don't need to make the 
+raw Markdown line up prettily. You can also use inline Markdown.
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
