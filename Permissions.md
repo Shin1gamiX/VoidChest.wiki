@@ -12,7 +12,7 @@
 |`voidchest.reload`| Gives access to the **/voidchest reload** command.|
 |`voidchest.stats`| Gives access to the **/voidchest stats** command.|
 |`voidchest.stats.other`| Gives access to the **/voidchest stats <player>** command.|
-|`voidchest.toggle`| Gives access to the **/voidchest toggle** command.|
+|`voidchest.toggle/ignore`| Gives access to the **/voidchest toggle** command.|
 |`voidchest.locate`| Gives access to the **/voidchest locate** command.|
 |`voidchest.break.<voidchest>`|Allows the user to **break** a specific voidchest type.|
 |`voidchest.break.*`|Allows the user to **break** all voidchest types.|
