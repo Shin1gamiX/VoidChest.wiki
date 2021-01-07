@@ -79,7 +79,7 @@ Mechanics:
   # Be aware that VoidChestPlaceEvent may not work properly if this is set to true.
   # Use only if you know what you're doing.
   voidchest-place-delay-check: false
-  
+
   # Should all voidchests have a single sell interval?
   # Set to false if you want voidchests to have different sell intervals.
   single-task: false
@@ -167,6 +167,12 @@ Mechanics:
     voidchests-near-chests: 
       enabled: false
       deny-message: "&c&l(!) &cYou can't place this voidchest near a chest!"
+
+  # Should the console print out how much money a player has made from a voidchest and it's location?
+  money-logging:
+    # If the voidchest made less than this number, the log won't be triggered.
+    minimum-amount: 0
+    enabled: true
 
 
 
@@ -326,4 +332,5 @@ Debugging:
   remove-player-data: true
   voidchest-mode-invalid-materials: true
   manipulating-voidchest: true
+~~~
 
