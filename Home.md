@@ -5,11 +5,11 @@
 
 MoneyPouch supports three economies as of now:
 
-* [Sell Prices](https://github.com/Shin1gamiX/VoidChest/wiki/Home/_edit#sell-prices)
-* [Stacking](https://github.com/Shin1gamiX/VoidChest/wiki/Home/_edit#stacking)
-* [Holograms](https://github.com/Shin1gamiX/VoidChest/wiki/Home/_edit#holograms)
-* [Money Bank](https://github.com/Shin1gamiX/VoidChest/wiki/Home/_edit#money-bank)
-* [TNT Bank](https://github.com/Shin1gamiX/VoidChest/wiki/Home/_edit#tnt-bank)
+* [Sell Prices](https://github.com/Shin1gamiX/VoidChest/wiki/#sell-prices)
+* [Stacking](https://github.com/Shin1gamiX/VoidChest/wiki/#stacking)
+* [Holograms](https://github.com/Shin1gamiX/VoidChest/wiki/#holograms)
+* [Money Bank](https://github.com/Shin1gamiX/VoidChest/wiki/#money-bank)
+* [TNT Bank](https://github.com/Shin1gamiX/VoidChest/wiki/#tnt-bank)
 
 ***
 
