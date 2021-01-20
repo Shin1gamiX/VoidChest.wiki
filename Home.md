@@ -22,6 +22,7 @@
   * UltimateStacker
   * SpaceStacker
   * RoseStacker
+  * zItemStacker
 * ## Holograms
   * HolographicDisplays
   * Holograms
