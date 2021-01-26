@@ -32,6 +32,7 @@
   * FabledSkyBlock
   * SaberFactions
   * MysqlEconomyBank
+  * RoyaleEconomy
 * ## TNT Bank
   * SaberFactions
   * SupremeFactions
