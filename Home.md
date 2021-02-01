@@ -4,10 +4,15 @@
 #### Current latest version is 1.8.1.
 
 * [Sell Prices](https://github.com/Shin1gamiX/VoidChest/wiki#sell-prices)
+  * Allow voidchest to take the prices from a specific plugin when it attempts to sell items.
 * [Stacking](https://github.com/Shin1gamiX/VoidChest/wiki#stacking)
+  * Voidchest will need to hook into the appropriate stacking plugin in order to get the correct stack amounts.
 * [Holograms](https://github.com/Shin1gamiX/VoidChest/wiki#holograms)
+  * Cool holograms above voidchests to display useful information.
 * [Money Bank](https://github.com/Shin1gamiX/VoidChest/wiki#money-bank)
+  * Allow profit to go into the player's bank instead of their personal account.
 * [TNT Bank](https://github.com/Shin1gamiX/VoidChest/wiki#tnt-bank)
+  * Any TNT instead of being sold will go into the player's TNT bank.
 
 ***
 
