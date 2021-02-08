@@ -50,7 +50,7 @@ Mechanics:
   # Should any bank system be used?
   bank:
   
-    # Available plugins: SuperiorSkyblock2, FabledSkyBlock, SaberFactions, MysqlEconomyBank, Custom, None
+    # Available plugins: SuperiorSkyblock2, FabledSkyBlock, SaberFactions, MysqlEconomyBank, RoyaleEconomy, Custom, None
     #
     # Setting this to custom will require you to have the addon plugin enabled before
     # voidchest attempts to hook into the bank. Meaning you'll have to play with `load-delay` above.
@@ -103,7 +103,9 @@ Mechanics:
 
   # Should voidchests drop when exploded by any kind of explosion, such as tnt, creepers, etc?
   drop-voidchest-on-explosion: 
-    enabled: false 
+    enabled: false
+
+  prevent-voidchest-from-exploding: false
 
   charge:
     
@@ -196,7 +198,7 @@ chunk-collector:
   # Set this to true if you wish to make this ability collect items that weren't sold nor purged.
   transfer-non-sellables: true
   
-  # Should the plugin attempt to hook to one of the three plugins: WildStacker, UltimateStacker, SpaceStacker, RoseStacker, NONE
+  # Should the plugin attempt to hook to one of the plugins: WildStacker, UltimateStacker, SpaceStacker, RoseStacker, zItemStacker, NONE
   hooks:
     stacking-plugin: NONE
 
@@ -293,22 +295,11 @@ Sell:
   # The interval is being run in seconds. This will only be selected if the path can't be found in the voidchest's file itself.
   interval: 10
 
-  # The mode is the prefered sell logic you'd like the plugin to use so as to choose
-  # the sell prices for items. 
+  # From which plugin should items have their prices picked from?
+  # Currently available: VoidChest, ShopGuiPlus, Essentials, CMI, Custom.
   #
-  #       * In case of ShopGUIPlus, it will select the first available
-  #         similar item that has a sell price from ShopGUIPlus's shop.
-  # 
-  #       * In case of VoidChest, it chooses prices depending on the shop.yml file.
-  #
-  #       * In case of Essentials, it chooses prices depending on the worth.yml file.
-  #
-  #       * In case of CMI, it chooses prices from the CMI plugin accordingly.
-  #
-  # As for custom, in order to use this you'll have to create your own plugin that
-  # implements a specific interface and then apply that class on startup. This way,
-  # if you have the mode as "custom", your custom's plugin sell logic should be applied.  
-  mode: voidchest
+  # Use "Custom" only if you know what you're doing, otherwise consult Shin1gamiX.
+  plugin-mode: voidchest
   
   # ignore-item-meta explanation: should the item meta be ignored? If this is set to
   # false, if an item has any item meta (lore, enchant, etc), it will not be considered
@@ -333,4 +324,3 @@ Debugging:
   voidchest-mode-invalid-materials: true
   manipulating-voidchest: true
 ~~~
-
