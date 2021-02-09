@@ -1,7 +1,7 @@
 #### ✦ | VoidChest | SellChest | Chunk Collector | Purge | Boosters | Holograms | ✦
 
-#### This wiki is designed for the 1.8.2 (DEV) version of voidchest.
-#### Current latest version is 1.8.1.
+#### This wiki is designed for the 1.8.2 version of voidchest.
+#### Current latest version is 1.8.2.
 
 * [Sell Prices](https://github.com/Shin1gamiX/VoidChest/wiki#sell-prices)
   * Allow voidchest to take the prices from a specific plugin when it attempts to sell items.
