@@ -21,6 +21,7 @@
   * VoidChest (Built in)
   * Essentials 
   * ShopGuiPlus
+  * EconomyShopGui
   * CMI
 * ## Stacking
   * WildStacker
@@ -31,6 +32,7 @@
 * ## Holograms
   * HolographicDisplays
   * Holograms
+  * DecentHolograms
   * CMI
 * ## Money Bank
   * SuperiorSkyblock2
