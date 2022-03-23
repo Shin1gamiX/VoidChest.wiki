@@ -19,3 +19,4 @@
 |`voidchest.place.*`|Allows the user to **place** all voidchest types.|
 |`voidchest.limit.<limit_type>`|Allows the player to place a certain amount of voidchests.|
 |`voidchest.limit.*`|Allows the player to **bypass** the voidchest place amount limit.|
+|`voidchest.break-other.bypass`|Allow players to break other users voidchests.|
